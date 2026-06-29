@@ -1,0 +1,70 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+    padding: 20px;
+    background: #222;
+}
+
+.player{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    width: 420px;
+}
+
+img{
+    width:250px;
+    height:250px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+button{
+    width:70px;
+    height:70px;
+    border:none;
+    border-radius:50%;
+    background:#bdc5c0;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+#progress{
+    width: 250px;
+    height: 4px;
+    display: block;
+    margin: 15px auto;
+    cursor: pointer;
+}
+#volume{
+    width:150px;
+    margin-top:20px;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+#playlist{
+    list-style:none;
+    padding:0;
+    margin-top:20px;
+}
+
+#playlist li{
+    background:white;
+    margin:5px;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#playlist li:hover{
+    background:#ddd;
+}
